@@ -1,0 +1,13 @@
+categoryID,parentCategoryID,categoryName
+1,,Action
+2,1,Adventure
+3,,Comedy
+4,,Drama
+5,,Horror
+6,1,Romance
+7,,Sci-Fi
+8,,Fantasy
+9,,Animation
+10,,Documentary
+11,1,Thriller
+12,,Family
